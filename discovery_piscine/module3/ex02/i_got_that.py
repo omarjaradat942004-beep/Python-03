@@ -5,4 +5,4 @@ while (True):
     if (arg == "STOP"):
         break
     else:
-        arg = input("What you gotta say? : ")
+        arg = input("I got that! Anything else? : ")
